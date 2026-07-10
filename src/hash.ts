@@ -15,7 +15,7 @@ import Jimp from 'jimp';
 /** Compute a 64-bit difference-hash from raw image bytes. Returns null on failure. */
 export async function dhashFromBytes(bytes: Buffer | Uint8Array): Promise<string | null> {
   try {
-    const img = await Jimp.read(Buffer.from(bytes));
+    const img = await Jimp.read(Buffer.isBuffer(bytes) ? bytes : Buffer.from(bytes));
     // 9x8 grayscale → compare each pixel to its right neighbor = 8x8 = 64 bits.
     img.greyscale().resize(9, 8);
     const data: Buffer = img.bitmap.data;
