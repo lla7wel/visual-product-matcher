@@ -1,0 +1,21 @@
+{
+  "name": "visual-product-matcher",
+  "version": "1.0.0",
+  "description": "Hybrid visual product recognition: layered identity signals (perceptual dHash, learned corrections), pluggable retrieval and vision providers, and multi-signal confidence scoring — with a human-in-the-loop learning loop.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "jimp": "^0.22.12"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.0",
+    "typescript": "^5.6.2"
+  },
+  "keywords": ["image-matching", "perceptual-hash", "dhash", "product-recognition", "visual-search", "human-in-the-loop"]
+}
