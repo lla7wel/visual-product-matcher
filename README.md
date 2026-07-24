@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/lla7wel/visual-product-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/lla7wel/visual-product-matcher/actions/workflows/ci.yml)
 
+**Portfolio case study:** [production context, architecture, and evidence](https://www.mohamedelbahlool.com/en/work/english-home-platform/)
+
 Match a customer photo to a product catalog with **layered signals** instead
 of a single similarity score — perceptual hashing, human-confirmed
 corrections, keyword retrieval and an optional vision model, combined into an
